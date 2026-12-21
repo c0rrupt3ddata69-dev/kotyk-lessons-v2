@@ -3383,7 +3383,7 @@ if (splash) {
   if (seen || !motionOn()) {
     splash.remove();
   } else {
-    setTimeout(() => splash.remove(), 1500);
+    setTimeout(() => splash.remove(), 2650);
   }
 }
 
